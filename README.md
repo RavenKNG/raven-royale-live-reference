@@ -4,6 +4,13 @@ This repository contains screenshots captured from the deployed public site, [ra
 
 The captures use the real guest Practice and Spectate flows. Player names, cards, and scores are live-session data and will vary later.
 
+## Proposed polished visual direction
+
+These are two ChatGPT ImageGen concept boards based on the live visual reference. They are proposed art direction only, not the current live UI and not implemented website assets.
+
+- [Desktop concept](concepts/raven-royale-desktop-concept.png)
+- [Mobile concept](concepts/raven-royale-mobile-concept.png)
+
 ## Live lobby
 
 ### Public lobby
